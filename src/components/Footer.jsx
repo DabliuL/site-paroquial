@@ -35,12 +35,12 @@ export default function Footer({ setActivePage, scrollToSection }) {
                   Paróquia N. S. da Guia
                 </span>
                 <span className="block text-[9px] uppercase text-gray-500 tracking-wider">
-                  Mauá - Magé - RJ
+                  Praia de Mauá - Magé - RJ
                 </span>
               </div>
             </div>
             <p className="text-sm leading-relaxed text-gray-400">
-              Uma comunidade de fé acolhedora e atuante, buscando levar a presença e o amor de Deus a cada lar no distrito de Mauá.
+              Uma comunidade de fé acolhedora e atuante, buscando levar a presença e o amor de Deus a cada lar em Praia de Mauá.
             </p>
             <div className="flex space-x-3 pt-2">
               <a href="https://facebook.com" target="_blank" rel="noreferrer" className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-liturgical-gold hover:text-mariana-navy transition-all text-gray-300">
@@ -79,7 +79,7 @@ export default function Footer({ setActivePage, scrollToSection }) {
               </li>
               <li>
                 <button onClick={() => handleNavClick('home', 'capelas')} className="hover:text-liturgical-gold hover:translate-x-1 transition-all cursor-pointer">
-                  Nossas 9 Capelas
+                  Nossas Capelas
                 </button>
               </li>
               <li>
@@ -131,7 +131,7 @@ export default function Footer({ setActivePage, scrollToSection }) {
                 <MapPin size={18} className="text-liturgical-gold shrink-0 mt-0.5" />
                 <span className="leading-tight text-gray-300">
                   Igreja de São Pedro<br />
-                  Praça Palmira Barenco – Praia de Olaria – Mauá<br />
+                  Praça Palmira Barenco – Praia de Olaria – Praia de Mauá<br />
                   Guia de Pacobaíba (Magé), RJ<br />
                   CEP: 25930-000
                 </span>

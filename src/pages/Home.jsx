@@ -213,7 +213,7 @@ export default function Home({ setActivePage, scrollToSection }) {
 
           {/* Subtitle */}
           <p className="text-lg sm:text-xl text-gray-300 font-sans font-light max-w-3xl mx-auto mb-10 leading-relaxed">
-            Bem-vindo à nossa paróquia em Mauá, Magé. Um espaço sagrado de acolhimento, oração e serviço onde juntos caminhamos sob o olhar maternal de Maria.
+            Bem-vindo à nossa paróquia em Praia de Mauá, Magé. Um espaço sagrado de acolhimento, oração e serviço onde juntos caminhamos sob o olhar maternal de Maria.
           </p>
 
           {/* Action Buttons */}
@@ -558,10 +558,10 @@ export default function Home({ setActivePage, scrollToSection }) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white mb-4">
-              Nossas 9 Capelas
+              Nossas Capelas
             </h2>
             <p className="text-gray-400 text-sm max-w-2xl mx-auto">
-              Nossa paróquia abrange um vasto território em Mauá Magé, abrigando 9 capelas comunidades que realizam celebrações semanais e atividades pastorais locais.
+              Nossa paróquia abrange um vasto território em Praia de Mauá, Magé, abrigando diversas capelas e comunidades que realizam celebrações semanais e atividades pastorais locais.
             </p>
           </div>
 

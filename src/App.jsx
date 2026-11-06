@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import DizimoModal from './components/DizimoModal';
 import Home from './pages/Home';
 import Contact from './pages/Contact';
 
@@ -52,6 +53,12 @@ function App() {
 
       {/* Footer component */}
       <Footer 
+        setActivePage={setActivePage} 
+        scrollToSection={scrollToSection} 
+      />
+
+      {/* Popup / Modal de convite para ser Dizimista */}
+      <DizimoModal 
         setActivePage={setActivePage} 
         scrollToSection={scrollToSection} 
       />

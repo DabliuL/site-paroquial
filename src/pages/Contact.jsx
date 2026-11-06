@@ -106,7 +106,7 @@ export default function Contact() {
                   <div>
                     <h4 className="text-sm font-semibold text-white">Endereço Principal</h4>
                     <p className="text-xs text-gray-400 mt-1 leading-relaxed">
-                      Igreja de São Pedro - Praça Palmira Barenco – Praia de Olaria – Mauá, Guia de Pacobaíba (Magé) - RJ, CEP: 25930-000
+                      Igreja de São Pedro - Praça Palmira Barenco – Praia de Olaria – Praia de Mauá, Guia de Pacobaíba (Magé) - RJ, CEP: 25930-000
                     </p>
                   </div>
                 </div>
