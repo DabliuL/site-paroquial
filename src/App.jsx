@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
-import DizimoModal from './components/DizimoModal';
+import DizimoBanner from './components/DizimoBanner';
 import Home from './pages/Home';
 import Contact from './pages/Contact';
 
@@ -29,11 +29,25 @@ function App() {
   const renderPage = () => {
     switch (activePage) {
       case 'home':
-        return <Home setActivePage={setActivePage} scrollToSection={scrollToSection} />;
+        return (
+          <>
+            <div className="pt-20">
+              <DizimoBanner setActivePage={setActivePage} />
+            </div>
+            <Home setActivePage={setActivePage} scrollToSection={scrollToSection} />
+          </>
+        );
       case 'contact':
         return <Contact />;
       default:
-        return <Home setActivePage={setActivePage} scrollToSection={scrollToSection} />;
+        return (
+          <>
+            <div className="pt-20">
+              <DizimoBanner setActivePage={setActivePage} />
+            </div>
+            <Home setActivePage={setActivePage} scrollToSection={scrollToSection} />
+          </>
+        );
     }
   };
 
@@ -53,12 +67,6 @@ function App() {
 
       {/* Footer component */}
       <Footer 
-        setActivePage={setActivePage} 
-        scrollToSection={scrollToSection} 
-      />
-
-      {/* Popup / Modal de convite para ser Dizimista */}
-      <DizimoModal 
         setActivePage={setActivePage} 
         scrollToSection={scrollToSection} 
       />
