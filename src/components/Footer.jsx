@@ -151,12 +151,14 @@ export default function Footer({ setActivePage, scrollToSection }) {
         {/* Footer Bottom */}
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500">
           <p>© {currentYear} Paróquia Nossa Senhora da Guia. Todos os direitos reservados.</p>
-          <div className="flex space-x-4 mt-4 md:mt-0">
+          <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 mt-4 md:mt-0">
             <span>Doutrina Católica</span>
             <span>•</span>
             <span>Diocese de Petrópolis</span>
             <span>•</span>
             <span>Feito com fé e devoção</span>
+            <span>•</span>
+            <span>Feito por <strong className="text-gray-400 font-medium">@daabliul</strong></span>
           </div>
         </div>
       </div>
